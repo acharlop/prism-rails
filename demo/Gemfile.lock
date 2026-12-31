@@ -114,6 +114,7 @@ GEM
       net-smtp
     marcel (1.2.1)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (6.0.6)
       drb (~> 2.0)
       prism (~> 1.5)
@@ -127,7 +128,8 @@ GEM
     net-smtp (0.5.1)
       net-protocol
     nio4r (2.7.5)
-    nokogiri (1.19.3-arm64-darwin)
+    nokogiri (1.19.3)
+      mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     pp (0.6.3)
       prettyprint
@@ -136,7 +138,7 @@ GEM
     psych (5.4.0)
       date
       stringio
-    puma (8.0.2)
+    puma (8.0.6)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.6)
@@ -209,6 +211,7 @@ GEM
 
 PLATFORMS
   arm64-darwin-25
+  x86_64-linux
 
 DEPENDENCIES
   prism-rails!
